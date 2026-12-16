@@ -80,8 +80,7 @@ let
   }.${stdenv.hostPlatform.system} or (throw "Unsupported system: ${stdenv.hostPlatform.system}");
 
   src-hash = {
-    aarch64-linux = "sha256-qrFh5sA+hjLILBwiNzWyMtkccXVvJUBeSPOKQq/hlTU=";
-    x86_64-linux = "sha256-YsWMtKYhbXzdgNcbKT/F3ssJHFknFvwJ8oQ/s+39ZG8=";
+    x86_64-linux = "sha256-Mz3ntQSCLA7X5umDcWdw0e6mgSIarz8VTS5tJjWZX8o=";
   }.${stdenv.hostPlatform.system} or (throw "Unsupported system: ${stdenv.hostPlatform.system}");
 
   src = fetchurl {
