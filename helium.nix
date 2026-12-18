@@ -72,7 +72,7 @@
 
 let
   pname = "helium";
-  version = "0.23.3.1";
+  version = "0.23.4.1";
 
   suffix = {
     aarch64-linux = "arm64";
